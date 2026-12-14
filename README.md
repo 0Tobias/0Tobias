@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=0Tobias&label=Profile%20views&color=f5a623&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=0Tobias&base=10193&label=Profile%20views&color=f5a623&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/0Tobias?label=Followers&style=flat-square&color=f5a623&labelColor=161b22" alt="Followers" />
 </p>
 
