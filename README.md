@@ -95,6 +95,10 @@ fun_fact:  Addicted to cycling 🚴
 ### 📊 GitHub stats
 
 <p align="center">
+  <img src="assets/stats-sep-nov.svg" alt="Sep – Nov 2026 activity: 631 commits across 17 repositories" />
+</p>
+
+<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=0Tobias&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f5a623&icon_color=f5a623&text_color=c9d1d9&ring_color=f5a623" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0Tobias&layout=compact&hide_border=true&bg_color=0d1117&title_color=f5a623&text_color=c9d1d9" alt="Top languages" />
 </p>

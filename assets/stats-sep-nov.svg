@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
+<style>
+.t{font-size:20px;font-weight:700;fill:#F5A623}.s{font-size:12px;fill:#8b949e}
+.n{font-size:30px;font-weight:700;fill:#fff}.l{font-size:13px;fill:#c9d1d9}
+.v{font-size:13px;font-weight:600;fill:#fff}.m{font-size:13px;fill:#c9d1d9}
+.f{opacity:0;animation:f .6s ease forwards}@keyframes f{to{opacity:1}}
+.g{transform-origin:0 225px;transform:scaleY(0);animation:g .9s ease-out forwards}@keyframes g{to{transform:scaleY(1)}}
+</style>
+<rect x="0.5" y="0.5" width="859" height="269" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="30" y="42" class="t">Sep – Nov 2026 activity</text>
+<text x="30" y="62" class="s">Including private &amp; organization repositories</text>
+<g class="f" style="animation-delay:0.10s"><text x="30" y="125" class="n">631</text><text x="30" y="145" class="l">Commits</text></g>
+<g class="f" style="animation-delay:0.22s"><text x="165" y="125" class="n">17</text><text x="165" y="145" class="l">Repositories</text></g>
+<g class="f" style="animation-delay:0.34s"><text x="30" y="200" class="n">44</text><text x="30" y="220" class="l">Active days</text></g>
+<g class="f" style="animation-delay:0.46s"><text x="165" y="200" class="n">15</text><text x="165" y="220" class="l">Longest streak (days)</text></g>
+<line x1="315" y1="80" x2="315" y2="245" stroke="#30363d"/>
+<line x1="560" y1="80" x2="560" y2="245" stroke="#30363d"/>
+<text x="345" y="92" class="m" font-weight="600">Commits per month</text>
+<rect class="g" style="animation-delay:0.20s" x="360" y="120" width="46" height="105" rx="5" fill="#F5A623" fill-opacity="1"/>
+<text class="v f" style="animation-delay:0.80s" x="383.0" y="113" text-anchor="middle">403</text>
+<text class="m" x="383.0" y="243" text-anchor="middle">Sep</text>
+<rect class="g" style="animation-delay:0.35s" x="432" y="212" width="46" height="13" rx="5" fill="#F5A623" fill-opacity="0.75"/>
+<text class="v f" style="animation-delay:0.95s" x="455.0" y="205" text-anchor="middle">48</text>
+<text class="m" x="455.0" y="243" text-anchor="middle">Oct</text>
+<rect class="g" style="animation-delay:0.50s" x="504" y="178" width="46" height="47" rx="5" fill="#F5A623" fill-opacity="0.75"/>
+<text class="v f" style="animation-delay:1.10s" x="527.0" y="171" text-anchor="middle">180</text>
+<text class="m" x="527.0" y="243" text-anchor="middle">Nov</text>
+<text x="590" y="92" class="m" font-weight="600">Languages (weighted by commits)</text>
+<clipPath id="c"><rect x="590" y="106" width="240" height="9" rx="4.5"/></clipPath><g clip-path="url(#c)">
+<rect x="590.0" y="106" width="75.4" height="9" fill="#3572A5"/>
+<rect x="664.9" y="106" width="56.4" height="9" fill="#3178C6"/>
+<rect x="720.8" y="106" width="23.1" height="9" fill="#F1E05A"/>
+<rect x="743.4" y="106" width="19.9" height="9" fill="#178600"/>
+<rect x="762.8" y="106" width="13.0" height="9" fill="#5391FE"/>
+<rect x="775.3" y="106" width="11.8" height="9" fill="#FF3E00"/>
+<rect x="786.6" y="106" width="43.9" height="9" fill="#8B949E"/>
+</g>
+<g class="f" style="animation-delay:0.30s"><circle cx="595" cy="139" r="5" fill="#3572A5"/><text x="606" y="143" class="l">Python <tspan fill="#8b949e">31.2%</tspan></text></g>
+<g class="f" style="animation-delay:0.38s"><circle cx="720" cy="139" r="5" fill="#3178C6"/><text x="731" y="143" class="l">TypeScript <tspan fill="#8b949e">23.3%</tspan></text></g>
+<g class="f" style="animation-delay:0.46s"><circle cx="595" cy="165" r="5" fill="#F1E05A"/><text x="606" y="169" class="l">JavaScript <tspan fill="#8b949e">9.4%</tspan></text></g>
+<g class="f" style="animation-delay:0.54s"><circle cx="720" cy="165" r="5" fill="#178600"/><text x="731" y="169" class="l">C# <tspan fill="#8b949e">8.1%</tspan></text></g>
+<g class="f" style="animation-delay:0.62s"><circle cx="595" cy="191" r="5" fill="#5391FE"/><text x="606" y="195" class="l">PowerShell <tspan fill="#8b949e">5.2%</tspan></text></g>
+<g class="f" style="animation-delay:0.70s"><circle cx="720" cy="191" r="5" fill="#FF3E00"/><text x="731" y="195" class="l">Svelte <tspan fill="#8b949e">4.7%</tspan></text></g>
+<g class="f" style="animation-delay:0.78s"><circle cx="595" cy="217" r="5" fill="#8B949E"/><text x="606" y="221" class="l">Other <tspan fill="#8b949e">18.1%</tspan></text></g>
+</svg>
