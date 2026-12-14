@@ -42,23 +42,52 @@ fun_fact:  Addicted to cycling 🚴
 
 ### 🛠️ Tech & tools
 
-<!-- Tilpas listen, så den matcher de teknologier, du faktisk bruger -->
+**Languages**
 <p>
-  <img src="https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=F5A623" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-161b22?style=for-the-badge&logo=css3&logoColor=F5A623" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F5A623" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=F5A623" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=F5A623" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=F5A623" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F5A623" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=F5A623" alt="Python" />
+  <img src="https://img.shields.io/badge/PowerShell-161b22?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVBNjIzIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA2bDcgNi03IDYiLz48cGF0aCBkPSJNMTMgMTloOCIvPjwvc3ZnPg%3D%3D&logoColor=F5A623" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/C%23_%2F_.NET-161b22?style=for-the-badge&logo=dotnet&logoColor=F5A623" alt="C# / .NET" />
+  <img src="https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=F5A623" alt="C++" />
+  <img src="https://img.shields.io/badge/Kotlin-161b22?style=for-the-badge&logo=kotlin&logoColor=F5A623" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=F5A623" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css&logoColor=F5A623" alt="CSS" />
+  <img src="https://img.shields.io/badge/Bash-161b22?style=for-the-badge&logo=gnubash&logoColor=F5A623" alt="Bash" />
 </p>
+
+**Frontend & apps**
 <p>
-  <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=F5A623" alt="Linux" />
+  <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=F5A623" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=F5A623" alt="Next.js" />
+  <img src="https://img.shields.io/badge/SvelteKit-161b22?style=for-the-badge&logo=svelte&logoColor=F5A623" alt="SvelteKit" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=for-the-badge&logo=tailwindcss&logoColor=F5A623" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-161b22?style=for-the-badge&logo=vite&logoColor=F5A623" alt="Vite" />
+  <img src="https://img.shields.io/badge/Capacitor-161b22?style=for-the-badge&logo=capacitor&logoColor=F5A623" alt="Capacitor" />
+  <img src="https://img.shields.io/badge/Android-161b22?style=for-the-badge&logo=android&logoColor=F5A623" alt="Android" />
+  <img src="https://img.shields.io/badge/Firebase-161b22?style=for-the-badge&logo=firebase&logoColor=F5A623" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Unreal_Engine-161b22?style=for-the-badge&logo=unrealengine&logoColor=F5A623" alt="Unreal Engine" />
+  <img src="https://img.shields.io/badge/SharePoint_SPFx-161b22?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y1QTYyMyI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEwLjUiIGhlaWdodD0iMTAuNSIvPjxyZWN0IHg9IjEyLjUiIHk9IjEiIHdpZHRoPSIxMC41IiBoZWlnaHQ9IjEwLjUiLz48cmVjdCB4PSIxIiB5PSIxMi41IiB3aWR0aD0iMTAuNSIgaGVpZ2h0PSIxMC41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjEwLjUiIGhlaWdodD0iMTAuNSIvPjwvc3ZnPg%3D%3D&logoColor=F5A623" alt="SharePoint SPFx" />
+</p>
+
+**Backend & infrastructure**
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=F5A623" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=F5A623" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=F5A623" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-161b22?style=for-the-badge&logo=redis&logoColor=F5A623" alt="Redis" />
   <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=F5A623" alt="Docker" />
+  <img src="https://img.shields.io/badge/Ansible-161b22?style=for-the-badge&logo=ansible&logoColor=F5A623" alt="Ansible" />
+  <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=F5A623" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F5A623" alt="Git" />
+</p>
+
+**Security & IT operations**
+<p>
   <img src="https://img.shields.io/badge/Fortinet-161b22?style=for-the-badge&logo=fortinet&logoColor=F5A623" alt="Fortinet" />
-  <img src="https://img.shields.io/badge/Kali_Linux-161b22?style=for-the-badge&logo=kalilinux&logoColor=F5A623" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Wireshark-161b22?style=for-the-badge&logo=wireshark&logoColor=F5A623" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Qualys-161b22?style=for-the-badge&logo=qualys&logoColor=F5A623" alt="Qualys" />
+  <img src="https://img.shields.io/badge/Microsoft_Intune-161b22?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y1QTYyMyI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEwLjUiIGhlaWdodD0iMTAuNSIvPjxyZWN0IHg9IjEyLjUiIHk9IjEiIHdpZHRoPSIxMC41IiBoZWlnaHQ9IjEwLjUiLz48cmVjdCB4PSIxIiB5PSIxMi41IiB3aWR0aD0iMTAuNSIgaGVpZ2h0PSIxMC41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjEwLjUiIGhlaWdodD0iMTAuNSIvPjwvc3ZnPg%3D%3D&logoColor=F5A623" alt="Microsoft Intune" />
+  <img src="https://img.shields.io/badge/PSADT-161b22?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVBNjIzIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA2bDcgNi03IDYiLz48cGF0aCBkPSJNMTMgMTloOCIvPjwvc3ZnPg%3D%3D&logoColor=F5A623" alt="PSADT" />
 </p>
 
 ---
